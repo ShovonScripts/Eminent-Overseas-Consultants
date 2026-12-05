@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-en="Our Guidance Process | Eminent Overseas & Consultants" data-ja="ガイダンスプロセス | エミネント海外留学コンサルタント">Our Guidance Process | Eminent Overseas & Consultants</title>
+  <meta name="description" data-en="Step-by-step transparent process for studying in Japan or UK. Ethical guidance, language training, visa support, and preparation for Bangladeshi students."
+         data-ja="日本または英国留学のためのステップバイステップの透明なプロセス。倫理的ガイダンス、語学研修、ビザサポート、バングラデシュ人学生のための準備。">
+  <meta name="theme-color" content="#0ea5e9" />
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="Our Guidance Process | Eminent Overseas & Consultants">
+  <meta property="og:description" content="Transparent step-by-step guidance process for Japan & UK study abroad. Ethical, no false promises.">
+  <meta property="og:image" content="https://eminentoverseas.uk/images/hero-banner-1.jpg">
+  <meta property="og:url" content="https://eminentoverseas.uk/process.html">
+  <meta property="og:type" content="website">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Our Guidance Process">
+  <meta name="twitter:description" content="Transparent study abroad process for Japan & UK">
+  <meta name="twitter:image" content="https://eminentoverseas.uk/images/hero-banner-1.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Process Page Specific CSS -->
+  <style>
+    /* ========================
+       PROCESS PAGE SPECIFIC STYLES
+       ======================== */
+    
+    /* Process Hero Section */
+    .process-hero {
+      margin-top: calc(var(--marquee-height) + var(--navbar-height));
+      padding: 6rem 0 4rem;
+      background: linear-gradient(135deg, 
+        rgba(14, 165, 233, 0.08) 0%, 
+        rgba(56, 189, 248, 0.04) 100%);
+      border-bottom: 1px solid var(--border-color);
+      position: relative;
+    }
+
+    [data-theme="dark"] .process-hero {
+      background: linear-gradient(135deg, 
+        rgba(14, 165, 233, 0.05) 0%, 
+        rgba(56, 189, 248, 0.02) 100%);
+    }
+
+    .process-hero .lead {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 800px;
+      margin: 0 auto 2rem;
+      line-height: 1.7;
+    }
+
+    /* Process Timeline */
+    .process-timeline {
+      padding: 5rem 0;
+      background-color: var(--bg-primary);
+    }
+
+    [data-theme="dark"] .process-timeline {
+      background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+    }
+
+    .timeline-step {
+      position: relative;
+      margin-bottom: 4rem;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .timeline-step.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .timeline-step:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-content {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition-base);
+      position: relative;
+    }
+
+    .timeline-content:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-xl);
+      border-color: var(--primary-300);
+    }
+
+    .step-number {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, var(--primary-600), var(--primary-400));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.25rem;
+      font-weight: 700;
+      position: absolute;
+      top: -25px;
+      left: 2rem;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+      z-index: 1;
+    }
+
+    .step-duration {
+      display: inline-block;
+      background: rgba(14, 165, 233, 0.1);
+      color: var(--primary-600);
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(14, 165, 233, 0.2);
+    }
+
+    .timeline-content h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+
+    .timeline-content .lead {
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      font-size: 1rem;
+    }
+
+    .step-features {
+      margin-bottom: 1.5rem;
+    }
+
+    .step-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .step-feature i {
+      color: var(--primary-500);
+      flex-shrink: 0;
+      margin-top: 0.25rem;
+    }
+
+    .step-outcome {
+      background: var(--bg-secondary);
+      border-left: 4px solid var(--primary-500);
+      padding: 1rem;
+      border-radius: var(--radius-md);
+      margin-top: 1rem;
+    }
+
+    .step-outcome h5 {
+      color: var(--primary-600);
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .step-outcome p {
+      color: var(--text-secondary);
+      margin: 0;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* Process Comparison Section */
+    .process-comparison {
+      padding: 5rem 0;
+      background-color: var(--bg-secondary);
+    }
+
+    [data-theme="dark"] .process-comparison {
+      background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+    }
+
+    .comparison-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      height: 100%;
+      transition: var(--transition-base);
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+    }
+
+    .comparison-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-xl);
+      border-color: var(--primary-300);
+    }
+
+    .country-icon {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 1.5rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--primary-600), var(--primary-400));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.75rem;
+      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.3);
+    }
+
+    .comparison-card.japan .country-icon {
+      background: linear-gradient(135deg, #dc2626, #ef4444);
+    }
+
+    .comparison-card.uk .country-icon {
+      background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+    }
+
+    .comparison-card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .timeline-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem;
+      text-align: left;
+    }
+
+    .timeline-number {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--primary-100);
+      color: var(--primary-700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      flex-shrink: 0;
+      font-size: 0.875rem;
+    }
+
+    [data-theme="dark"] .timeline-number {
+      background: rgba(14, 165, 233, 0.2);
+      color: var(--primary-300);
+    }
+
+    .timeline-text {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .comparison-highlight {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .comparison-highlight h5 {
+      color: var(--primary-600);
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    .comparison-highlight ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .comparison-highlight li {
+      padding: 0.375rem 0;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .comparison-highlight li i {
+      color: var(--primary-500);
+      margin-top: 0.25rem;
+      flex-shrink: 0;
+    }
+
+    /* Requirements Section */
+    .requirements-section {
+      padding: 5rem 0;
+      background-color: var(--bg-primary);
+    }
+
+    [data-theme="dark"] .requirements-section {
+      background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+    }
+
+    .requirements-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .requirement-category {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      transition: var(--transition-base);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .requirement-category:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-xl);
+      border-color: var(--primary-300);
+    }
+
+    .category-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--primary-600), var(--primary-400));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .requirement-category h4 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: var(--text-primary);
+    }
+
+    .requirement-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .requirement-list li {
+      padding: 0.5rem 0;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-light);
+      font-size: 0.9rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .requirement-list li:last-child {
+      border-bottom: none;
+    }
+
+    .requirement-list li i {
+      color: var(--primary-500);
+      margin-top: 0.25rem;
+      flex-shrink: 0;
+    }
+
+    .requirement-important {
+      background: rgba(239, 68, 68, 0.08);
+      border-left: 4px solid var(--error);
+      padding: 0.875rem;
+      border-radius: var(--radius-md);
+      margin-top: 1rem;
+    }
+
+    .requirement-important h5 {
+      color: var(--error);
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .requirement-important p {
+      color: var(--text-secondary);
+      margin: 0;
+      font-size: 0.85rem;
+      line-height: 1.5;
+    }
+
+    /* CTA Section for Process Page */
+    .process-cta {
+      padding: 5rem 0;
+      background: linear-gradient(135deg, var(--primary-700), var(--primary-900));
+      color: white;
+      text-align: center;
+    }
+
+    .process-cta h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+      color: white;
+    }
+
+    .process-cta p {
+      font-size: 1.125rem;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 2rem;
+      line-height: 1.6;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta-steps {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin: 2rem 0;
+      flex-wrap: wrap;
+    }
+
+    .cta-step {
+      text-align: center;
+      flex: 1;
+      min-width: 150px;
+    }
+
+    .cta-step-number {
+      width: 50px;
+      height: 50px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary-700);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 auto 0.75rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .cta-step p {
+      font-size: 0.95rem;
+      color: white;
+      margin: 0;
+    }
+
+    /* Responsive Design for Process Page */
+    @media (max-width: 768px) {
+      .process-hero {
+        padding: 4rem 0 3rem;
+      }
+
+      .process-hero .display-2 {
+        font-size: 2.25rem;
+      }
+
+      .process-hero .lead {
+        font-size: 1.125rem;
+      }
+
+      .process-timeline,
+      .process-comparison,
+      .requirements-section {
+        padding: 3rem 0;
+      }
+
+      .timeline-content {
+        padding: 1.5rem;
+      }
+
+      .step-number {
+        width: 45px;
+        height: 45px;
+        font-size: 1.125rem;
+      }
+
+      .timeline-content h3 {
+        font-size: 1.375rem;
+      }
+
+      .comparison-card {
+        padding: 1.5rem;
+      }
+
+      .country-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+      }
+
+      .requirements-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-cta {
+        padding: 3rem 0;
+      }
+
+      .process-cta h2 {
+        font-size: 2rem;
+      }
+
+      .process-cta p {
+        font-size: 1rem;
+      }
+
+      .cta-steps {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .process-hero .display-2 {
+        font-size: 2rem;
+      }
+
+      .timeline-content {
+        padding: 1.25rem;
+      }
+
+      .step-number {
+        left: 1.25rem;
+      }
+
+      .comparison-card {
+        padding: 1.25rem;
+      }
+
+      .process-cta h2 {
+        font-size: 1.75rem;
+      }
+    }
+
+    /* Animation delays for timeline steps */
+    .timeline-step:nth-child(1) { transition-delay: 100ms; }
+    .timeline-step:nth-child(2) { transition-delay: 200ms; }
+    .timeline-step:nth-child(3) { transition-delay: 300ms; }
+    .timeline-step:nth-child(4) { transition-delay: 400ms; }
+    .timeline-step:nth-child(5) { transition-delay: 500ms; }
+    .timeline-step:nth-child(6) { transition-delay: 600ms; }
+    .timeline-step:nth-child(7) { transition-delay: 700ms; }
+  </style>
+  <link rel="canonical" href="https://eminentoverseas.uk/process.html" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Eminent Overseas & Consultants",
+    "url": "https://eminentoverseas.uk/",
+    "logo": "https://eminentoverseas.uk/logo.png",
+    "image": "https://eminentoverseas.uk/images/hero-banner-1.jpg",
+    "description": "Professional overseas education consultancy based at 16/9 Indira Road, Dhaka-1212, Bangladesh, dedicated to guiding students toward internationally recognized academic opportunities in Japan and the United Kingdom.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16/9 Indira Road",
+      "addressLocality": "Dhaka",
+      "postalCode": "1212",
+      "addressCountry": "BD"
+    },
+    "telephone": "+8801736731457",
+    "email": "info@eminentoverseas.uk"
+  }
+  </script>
+  <meta name="keywords" content="Eminent Overseas, study in Japan, study in UK, study abroad Bangladesh, student visa guidance, overseas education consultancy, Dhaka" />
+</head>
+
+<body>
+  <!-- Top Running Marquee -->
+  <div class="top-marquee" aria-label="Eminent Overseas Announcement">
+    <a href="contact.php" title="Start Your Study Abroad Journey">
+      <div class="marquee-container">
+        <div class="marquee-track">
+          <!-- Content will be populated by JavaScript -->
+        </div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html" aria-label="Eminent Overseas Home">
+        <img src="logo.png" alt="Eminent Overseas & Consultants Logo" class="brand-logo-img" loading="lazy" />
+      </a>
+
+      <div class="mobile-controls d-lg-none">
+        <button class="lang-toggle lang-toggle-mobile" id="langToggleMobile" type="button" aria-label="Toggle language">
+          EN
+        </button>
+        <button class="theme-toggle theme-toggle-mobile" id="themeToggleMobile" type="button" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Open menu" aria-expanded="false" aria-controls="navbarNav">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <!-- Home -->
+          <li class="nav-item"><a class="nav-link" href="index.html" data-en="Home" data-ja="ホーム">Home</a></li>
+          
+          <!-- About Us -->
+          <li class="nav-item"><a class="nav-link" href="about.html" data-en="About Us" data-ja="会社概要">About Us</a></li>
+          
+          <!-- Destinations Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <span data-en="Destinations" data-ja="留学先">Destinations</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="study-japan.html" data-en="Study in Japan" data-ja="日本留学">Study in Japan</a></li>
+              <li><a class="dropdown-item" href="study-uk.html" data-en="Study in UK" data-ja="英国留学">Study in UK</a></li>
+            </ul>
+          </li>
+          
+          <!-- Services Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <span data-en="Services" data-ja="サービス">Services</span>
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="japanese-course.html" data-en="Japanese Course" data-ja="日本語コース">Japanese Course</a></li>
+              <li><a class="dropdown-item" href="visa-guidance.html" data-en="Visa Guidance" data-ja="ビザサポート">Visa Guidance</a></li>
+            </ul>
+          </li>
+          
+          <!-- Process (Active) -->
+          <li class="nav-item"><a class="nav-link active" href="process.html" data-en="Process" data-ja="プロセス">Process</a></li>
+          
+          <!-- Stories -->
+          <li class="nav-item"><a class="nav-link" href="success-stories.html" data-en="Stories" data-ja="成功事例">Stories</a></li>
+          
+          <!-- Contact (will show as Book Consultation button on desktop) -->
+          <li class="nav-item d-lg-none"><a class="nav-link" href="contact.php" data-en="Contact" data-ja="お問い合わせ">Contact</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2 d-none d-lg-flex">
+          <button class="lang-toggle" id="langToggleDesktop" type="button" aria-label="Toggle language">
+            EN
+          </button>
+          <button class="theme-toggle" id="themeToggleDesktop" type="button" aria-label="Toggle theme">
+            <i class="fas fa-moon"></i>
+          </button>
+          <!-- Contact now shows as Book Consultation button on desktop -->
+          <a href="contact.php" class="nav-highlight" data-en="Book Consultation" data-ja="相談を予約">Book Consultation</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Process Hero Section -->
+  <section class="process-hero" id="hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto text-center">
+          <h1 class="display-2 mb-4 animate-on-scroll">
+            <span class="text-gradient" data-en="Our Transparent Guidance Process" data-ja="透明なガイダンスプロセス">Our Transparent Guidance Process</span>
+          </h1>
+          <p class="lead animate-on-scroll" style="transition-delay: 120ms;"
+             data-en="At Eminent Overseas & Consultants, we follow a structured, ethical approach to ensure proper preparation for your study abroad journey. No false promises, just realistic guidance and support."
+             data-ja="エミネント海外留学コンサルタントでは、留学の旅に適切に備えるための体系的な倫理的アプローチに従います。偽りの約束はなく、現実的なガイダンスとサポートのみです。">
+            At Eminent Overseas & Consultants, we follow a structured, ethical approach to ensure proper preparation for your study abroad journey. No false promises, just realistic guidance and support.
+          </p>
+          <div class="d-flex flex-wrap gap-3 justify-content-center animate-on-scroll" style="transition-delay: 240ms;">
+            <a href="#timeline" class="btn btn-primary">
+              <i class="fas fa-list-ol me-2"></i> <span data-en="View Process Steps" data-ja="プロセスステップを見る">View Process Steps</span>
+            </a>
+            <a href="#comparison" class="btn btn-secondary">
+              <i class="fas fa-exchange-alt me-2"></i> <span data-en="Compare Japan & UK" data-ja="日本と英国を比較">Compare Japan & UK</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Timeline -->
+  <section class="process-timeline" id="timeline">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+          <h2 class="display-3 mb-4 section-title animate-on-scroll" data-en="Step-by-Step Guidance Process" data-ja="ステップバイステップのガイダンスプロセス">Step-by-Step Guidance Process</h2>
+          <p class="section-subtitle animate-on-scroll" style="transition-delay: 120ms;"
+             data-en="Our transparent 7-step process ensures you're fully prepared for your study abroad journey. Each step builds upon the previous one to create a solid foundation."
+             data-ja="透明な7ステップのプロセスは、留学の旅に完全に備えることを保証します。各ステップは前のステップに基づいて強固な基盤を作ります。">
+            Our transparent 7-step process ensures you're fully prepared for your study abroad journey. Each step builds upon the previous one to create a solid foundation.
+          </p>
+        </div>
+      </div>
+
+      <div class="process-steps-container">
+        <!-- Step 1 -->
+        <div class="timeline-step animate-on-scroll">
+          <div class="timeline-content">
+            <div class="step-number">1</div>
+            <span class="step-duration" data-en="Week 1" data-ja="第1週">Week 1</span>
+            <h3 data-en="Initial Consultation & Profile Assessment" data-ja="初回相談・プロファイル評価">Initial Consultation & Profile Assessment</h3>
+            <p class="lead" data-en="We begin with a comprehensive consultation to understand your academic background, career goals, and study preferences."
+               data-ja="あなたの学歴、キャリア目標、学習希望を理解するための包括的な相談から始めます。">
+              We begin with a comprehensive consultation to understand your academic background, career goals, and study preferences.
+            </p>
+            
+            <div class="step-features">
+              <div class="step-feature">
+                <i class="fas fa-user-graduate"></i>
+                <span data-en="Academic record evaluation and gap analysis" data-ja="学業成績評価とギャップ分析">Academic record evaluation and gap analysis</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-bullseye"></i>
+                <span data-en="Career goal alignment and realistic expectation setting" data-ja="キャリア目標調整と現実的な期待設定">Career goal alignment and realistic expectation setting</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-money-bill-wave"></i>
+                <span data-en="Financial capacity assessment and budget planning" data-ja="経済能力評価と予算計画">Financial capacity assessment and budget planning</span>
+              </div>
+            </div>
+
+            <div class="step-outcome">
+              <h5 data-en="Outcome" data-ja="結果">Outcome</h5>
+              <p data-en="Clear understanding of your profile and realistic study abroad options for Japan or UK."
+                 data-ja="あなたのプロファイルと日本または英国への現実的な留学オプションの明確な理解。">
+                Clear understanding of your profile and realistic study abroad options for Japan or UK.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="timeline-step animate-on-scroll" style="transition-delay: 120ms;">
+          <div class="timeline-content">
+            <div class="step-number">2</div>
+            <span class="step-duration" data-en="Week 2-3" data-ja="第2-3週">Week 2-3</span>
+            <h3 data-en="Country & Program Selection" data-ja="国・プログラム選択">Country & Program Selection</h3>
+            <p class="lead" data-en="Based on your profile, we help you choose between Japan and UK, and select appropriate programs that match your goals."
+               data-ja="あなたのプロファイルに基づき、日本と英国の選択を支援し、目標に合った適切なプログラムを選択します。">
+              Based on your profile, we help you choose between Japan and UK, and select appropriate programs that match your goals.
+            </p>
+            
+            <div class="step-features">
+              <div class="step-feature">
+                <i class="fas fa-flag"></i>
+                <span data-en="Detailed comparison of Japan vs UK education systems" data-ja="日本対英国教育制度の詳細比較">Detailed comparison of Japan vs UK education systems</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-school"></i>
+                <span data-en="Institution and program recommendation based on eligibility" data-ja="適格性に基づく教育機関とプログラム推奨">Institution and program recommendation based on eligibility</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-calendar-alt"></i>
+                <span data-en="Intake selection (April/September for Japan, September/January for UK)" data-ja="入学時期選択（日本は4月/9月、英国は9月/1月）">Intake selection (April/September for Japan, September/January for UK)</span>
+              </div>
+            </div>
+
+            <div class="step-outcome">
+              <h5 data-en="Outcome" data-ja="結果">Outcome</h5>
+              <p data-en="Finalized country selection and shortlisted 3-5 suitable institutions."
+                 data-ja="最終的な国選択と3-5校の適切な教育機関の短リスト。">
+                Finalized country selection and shortlisted 3-5 suitable institutions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="timeline-step animate-on-scroll" style="transition-delay: 240ms;">
+          <div class="timeline-content">
+            <div class="step-number">3</div>
+            <span class="step-duration" data-en="Month 1-6 (Japan) / Month 1-2 (UK)" data-ja="1-6ヶ月（日本）/ 1-2ヶ月（英国）">Month 1-6 (Japan) / Month 1-2 (UK)</span>
+            <h3 data-en="Language Preparation (Japan Track Only)" data-ja="語学準備（日本コースのみ）">Language Preparation (Japan Track Only)</h3>
+            <p class="lead" data-en="For Japan-bound students, we provide intensive Japanese language training (N5/N4) in our offline classrooms."
+               data-ja="日本行きの学生には、対面教室での集中的な日本語研修（N5/N4）を提供します。">
+              For Japan-bound students, we provide intensive Japanese language training (N5/N4) in our offline classrooms.
+            </p>
+            
+            <div class="step-features">
+              <div class="step-feature">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span data-en="Structured offline classroom training (3 hours daily, 6 days/week)" data-ja="体系的な対面教室研修（毎日3時間、週6日）">Structured offline classroom training (3 hours daily, 6 days/week)</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-book"></i>
+                <span data-en="JLPT/NAT test preparation and practice exams" data-ja="JLPT/NATテスト準備と模擬試験">JLPT/NAT test preparation and practice exams</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-comments"></i>
+                <span data-en="Conversational practice and cultural orientation" data-ja="会話練習と文化オリエンテーション">Conversational practice and cultural orientation</span>
+              </div>
+            </div>
+
+            <div class="step-outcome">
+              <h5 data-en="Outcome" data-ja="結果">Outcome</h5>
+              <p data-en="Achieve required Japanese proficiency (N5 minimum) for application and daily life in Japan."
+                 data-ja="日本での申請と日常生活に必要な日本語能力（最低N5）の達成。">
+                Achieve required Japanese proficiency (N5 minimum) for application and daily life in Japan.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="timeline-step animate-on-scroll" style="transition-delay: 360ms;">
+          <div class="timeline-content">
+            <div class="step-number">4</div>
+            <span class="step-duration" data-en="Month 2-3" data-ja="2-3ヶ月">Month 2-3</span>
+            <h3 data-en="Application Preparation & Submission" data-ja="申請準備・提出">Application Preparation & Submission</h3>
+            <p class="lead" data-en="We guide you through the complete application process, ensuring all documents meet institutional requirements."
+               data-ja="申請プロセス全体をガイドし、すべての書類が教育機関の要件を満たすことを保証します。">
+              We guide you through the complete application process, ensuring all documents meet institutional requirements.
+            </p>
+            
+            <div class="step-features">
+              <div class="step-feature">
+                <i class="fas fa-file-alt"></i>
+                <span data-en="Document checklist and preparation guidance" data-ja="書類チェックリストと準備ガイダンス">Document checklist and preparation guidance</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-edit"></i>
+                <span data-en="SOP/Personal statement review and improvement" data-ja="SOP/個人陳述書のレビューと改善">SOP/Personal statement review and improvement</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-paper-plane"></i>
+                <span data-en="Application form completion and submission monitoring" data-ja="申請書完成と提出監視">Application form completion and submission monitoring</span>
+              </div>
+            </div>
+
+            <div class="step-outcome">
+              <h5 data-en="Outcome" data-ja="結果">Outcome</h5>
+              <p data-en="Complete application package submitted to selected institutions."
+                 data-ja="選択した教育機関への完全な申請パッケージの提出。">
+                Complete application package submitted to selected institutions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="timeline-step animate-on-scroll" style="transition-delay: 480ms;">
+          <div class="timeline-content">
+            <div class="step-number">5</div>
+            <span class="step-duration" data-en="Month 4-5" data-ja="4-5ヶ月">Month 4-5</span>
+            <h3 data-en="Admission & Offer Letter Processing" data-ja="入学許可・オファーレター処理">Admission & Offer Letter Processing</h3>
+            <p class="lead" data-en="We monitor your application status and assist with offer letter acceptance and conditional offer fulfillment."
+               data-ja="申請状況を監視し、オファーレター受諾と条件付きオファー履行を支援します。">
+              We monitor your application status and assist with offer letter acceptance and conditional offer fulfillment.
+            </p>
+            
+            <div class="step-features">
+              <div class="step-feature">
+                <i class="fas fa-envelope-open-text"></i>
+                <span data-en="Application tracking and status updates" data-ja="申請追跡と状況更新">Application tracking and status updates</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-file-contract"></i>
+                <span data-en="Offer letter review and acceptance guidance" data-ja="オファーレターレビューと受諾ガイダンス">Offer letter review and acceptance guidance</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-tasks"></i>
+                <span data-en="Conditional offer requirements fulfillment support" data-ja="条件付きオファー要件履行サポート">Conditional offer requirements fulfillment support</span>
+              </div>
+            </div>
+
+            <div class="step-outcome">
+              <h5 data-en="Outcome" data-ja="結果">Outcome</h5>
+              <p data-en="Received and accepted offer letter from your chosen institution."
+                 data-ja="選択した教育機関からのオファーレター受領と受諾。">
+                Received and accepted offer letter from your chosen institution.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div class="timeline-step animate-on-scroll" style="transition-delay: 600ms;">
+          <div class="timeline-content">
+            <div class="step-number">6</div>
+            <span class="step-duration" data-en="Month 5-6" data-ja="5-6ヶ月">Month 5-6</span>
+            <h3 data-en="Visa Documentation & Interview Preparation" data-ja="ビザ書類・面接準備">Visa Documentation & Interview Preparation</h3>
+            <p class="lead" data-en="We prepare you for the visa application process with comprehensive documentation support and interview practice."
+               data-ja="包括的な書類サポートと面接練習でビザ申請プロセスに備えます。">
+              We prepare you for the visa application process with comprehensive documentation support and interview practice.
+            </p>
+            
+            <div class="step-features">
+              <div class="step-feature">
+                <i class="fas fa-passport"></i>
+                <span data-en="Visa document checklist and preparation guidance" data-ja="ビザ書類チェックリストと準備ガイダンス">Visa document checklist and preparation guidance</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-file-invoice-dollar"></i>
+                <span data-en="Financial proof preparation and bank documentation" data-ja="資金証明準備と銀行書類">Financial proof preparation and bank documentation</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-comments"></i>
+                <span data-en="Mock interview sessions and Q&A preparation" data-ja="模擬面接セッションとQ&A準備">Mock interview sessions and Q&A preparation</span>
+              </div>
+            </div>
+
+            <div class="step-outcome">
+              <h5 data-en="Outcome" data-ja="結果">Outcome</h5>
+              <p data-en="Complete visa application package and interview readiness."
+                 data-ja="完全なビザ申請パッケージと面接準備。">
+                Complete visa application package and interview readiness.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 7 -->
+        <div class="timeline-step animate-on-scroll" style="transition-delay: 700ms;">
+          <div class="timeline-content">
+            <div class="step-number">7</div>
+            <span class="step-duration" data-en="Month 6-7" data-ja="6-7ヶ月">Month 6-7</span>
+            <h3 data-en="Pre-Departure Orientation & Travel Support" data-ja="出発前オリエンテーション・旅行サポート">Pre-Departure Orientation & Travel Support</h3>
+            <p class="lead" data-en="We ensure you're fully prepared for your new life abroad with comprehensive orientation and travel arrangements."
+               data-ja="包括的なオリエンテーションと旅行手配で海外での新しい生活に完全に備えます。">
+              We ensure you're fully prepared for your new life abroad with comprehensive orientation and travel arrangements.
+            </p>
+            
+            <div class="step-features">
+              <div class="step-feature">
+                <i class="fas fa-plane"></i>
+                <span data-en="Flight booking assistance and airport transfer guidance" data-ja="航空券予約支援と空港送迎ガイダンス">Flight booking assistance and airport transfer guidance</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-home"></i>
+                <span data-en="Accommodation arrangement and housing guidance" data-ja="宿泊施設手配と住居ガイダンス">Accommodation arrangement and housing guidance</span>
+              </div>
+              <div class="step-feature">
+                <i class="fas fa-graduation-cap"></i>
+                <span data-en="Academic and cultural orientation for successful adaptation" data-ja="成功した適応のための学術・文化オリエンテーション">Academic and cultural orientation for successful adaptation</span>
+              </div>
+            </div>
+
+            <div class="step-outcome">
+              <h5 data-en="Outcome" data-ja="結果">Outcome</h5>
+              <p data-en="Fully prepared for departure with travel arrangements and cultural understanding."
+                 data-ja="旅行手配と文化的理解で出発に完全に備える。">
+                Fully prepared for departure with travel arrangements and cultural understanding.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Comparison Section -->
+  <section class="process-comparison" id="comparison">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+          <h2 class="display-3 mb-4 section-title animate-on-scroll" data-en="Process Comparison: Japan vs UK" data-ja="プロセス比較: 日本 vs 英国">Process Comparison: Japan vs UK</h2>
+          <p class="section-subtitle animate-on-scroll" style="transition-delay: 120ms;"
+             data-en="While the overall process is similar, there are key differences in timeline, requirements, and preparation for Japan and UK study programs."
+             data-ja="全体的なプロセスは似ていますが、日本と英国の学習プログラムではタイムライン、要件、準備に重要な違いがあります。">
+            While the overall process is similar, there are key differences in timeline, requirements, and preparation for Japan and UK study programs.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 animate-on-scroll">
+          <div class="comparison-card japan">
+            <div class="country-icon">
+              <i class="fas fa-landmark"></i>
+            </div>
+            <h3 data-en="Japan Process Timeline" data-ja="日本プロセスタイムライン">Japan Process Timeline</h3>
+            
+            <div class="timeline-item">
+              <div class="timeline-number">1</div>
+              <div class="timeline-text" data-en="Initial Consultation (Week 1)" data-ja="初回相談（第1週）">Initial Consultation (Week 1)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">2</div>
+              <div class="timeline-text" data-en="Japanese Language Training (3-6 Months)" data-ja="日本語研修（3-6ヶ月）">Japanese Language Training (3-6 Months)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">3</div>
+              <div class="timeline-text" data-en="School Application (Month 3-4)" data-ja="学校申請（3-4ヶ月目）">School Application (Month 3-4)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">4</div>
+              <div class="timeline-text" data-en="Visa Application (Month 5-6)" data-ja="ビザ申請（5-6ヶ月目）">Visa Application (Month 5-6)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">5</div>
+              <div class="timeline-text" data-en="Pre-Departure (Month 6-7)" data-ja="出発前準備（6-7ヶ月目）">Pre-Departure (Month 6-7)</div>
+            </div>
+
+            <div class="comparison-highlight">
+              <h5 data-en="Key Differences for Japan" data-ja="日本の主な違い">Key Differences for Japan</h5>
+              <ul>
+                <li><i class="fas fa-language"></i><span data-en="Japanese language proficiency required (N5 minimum)" data-ja="日本語能力必須（最低N5）">Japanese language proficiency required (N5 minimum)</span></li>
+                <li><i class="fas fa-clock"></i><span data-en="Longer preparation time (6-7 months average)" data-ja="準備期間が長い（平均6-7ヶ月）">Longer preparation time (6-7 months average)</span></li>
+                <li><i class="fas fa-school"></i><span data-en="Focus on technical/specialized training colleges" data-ja="専門学校/専修学校に焦点">Focus on technical/specialized training colleges</span></li>
+                <li><i class="fas fa-briefcase"></i><span data-en="Part-time work: 28 hours/week allowed" data-ja="アルバイト: 週28時間許可">Part-time work: 28 hours/week allowed</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 animate-on-scroll" style="transition-delay: 120ms;">
+          <div class="comparison-card uk">
+            <div class="country-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 data-en="UK Process Timeline" data-ja="英国プロセスタイムライン">UK Process Timeline</h3>
+            
+            <div class="timeline-item">
+              <div class="timeline-number">1</div>
+              <div class="timeline-text" data-en="Initial Consultation (Week 1)" data-ja="初回相談（第1週）">Initial Consultation (Week 1)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">2</div>
+              <div class="timeline-text" data-en="IELTS/English Preparation (1-2 Months)" data-ja="IELTS/英語準備（1-2ヶ月）">IELTS/English Preparation (1-2 Months)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">3</div>
+              <div class="timeline-text" data-en="University Application (Month 2-3)" data-ja="大学申請（2-3ヶ月目）">University Application (Month 2-3)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">4</div>
+              <div class="timeline-text" data-en="Visa Application (Month 4-5)" data-ja="ビザ申請（4-5ヶ月目）">Visa Application (Month 4-5)</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-number">5</div>
+              <div class="timeline-text" data-en="Pre-Departure (Month 5-6)" data-ja="出発前準備（5-6ヶ月目）">Pre-Departure (Month 5-6)</div>
+            </div>
+
+            <div class="comparison-highlight">
+              <h5 data-en="Key Differences for UK" data-ja="英国の主な違い">Key Differences for UK</h5>
+              <ul>
+                <li><i class="fas fa-language"></i><span data-en="English proficiency required (IELTS 6.0+ minimum)" data-ja="英語能力必須（最低IELTS 6.0以上）">English proficiency required (IELTS 6.0+ minimum)</span></li>
+                <li><i class="fas fa-clock"></i><span data-en="Shorter preparation time (5-6 months average)" data-ja="準備期間が短い（平均5-6ヶ月）">Shorter preparation time (5-6 months average)</span></li>
+                <li><i class="fas fa-university"></i><span data-en="Focus on university degree programs" data-ja="大学学位プログラムに焦点">Focus on university degree programs</span></li>
+                <li><i class="fas fa-briefcase"></i><span data-en="Part-time work: 20 hours/week allowed" data-ja="アルバイト: 週20時間許可">Part-time work: 20 hours/week allowed</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-lg-10 mx-auto text-center">
+          <div class="requirement-important">
+            <h5 data-en="Important Notice" data-ja="重要なお知らせ">Important Notice</h5>
+            <p data-en="We provide guidance and preparation support only. We do not guarantee visa approval or admission outcomes. Final decisions are made by embassies and educational institutions based on their criteria."
+               data-ja="ガイダンスと準備サポートのみを提供します。ビザ承認や入学結果を保証するものではありません。最終決定は大使館と教育機関が独自の基準に基づいて行います。">
+              We provide guidance and preparation support only. We do not guarantee visa approval or admission outcomes. Final decisions are made by embassies and educational institutions based on their criteria.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Requirements Section -->
+  <section class="requirements-section" id="requirements">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+          <h2 class="display-3 mb-4 section-title animate-on-scroll" data-en="General Requirements Checklist" data-ja="一般要件チェックリスト">General Requirements Checklist</h2>
+          <p class="section-subtitle animate-on-scroll" style="transition-delay: 120ms;"
+             data-en="While specific requirements vary by country and institution, here are the general documents and qualifications you'll need to prepare."
+             data-ja="具体的な要件は国と教育機関によって異なりますが、準備が必要な一般的な書類と資格は以下の通りです。">
+            While specific requirements vary by country and institution, here are the general documents and qualifications you'll need to prepare.
+          </p>
+        </div>
+      </div>
+
+      <div class="requirements-grid">
+        <div class="requirement-category animate-on-scroll">
+          <div class="category-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h4 data-en="Academic Documents" data-ja="学業書類">Academic Documents</h4>
+          <ul class="requirement-list">
+            <li><i class="fas fa-check"></i><span data-en="All academic transcripts and certificates" data-ja="すべての学業成績証明書と証明書">All academic transcripts and certificates</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Minimum 2.5+ GPA for most programs" data-ja="ほとんどのプログラムで最低GPA 2.5以上">Minimum 2.5+ GPA for most programs</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Proof of graduation/completion" data-ja="卒業/修了証明">Proof of graduation/completion</span></li>
+            <li><i class="fas fa-check"></i><span data-en="School/college leaving certificate" data-ja="学校/大学卒業証明書">School/college leaving certificate</span></li>
+          </ul>
+        </div>
+
+        <div class="requirement-category animate-on-scroll" style="transition-delay: 120ms;">
+          <div class="category-icon">
+            <i class="fas fa-language"></i>
+          </div>
+          <h4 data-en="Language Proficiency" data-ja="語学能力">Language Proficiency</h4>
+          <ul class="requirement-list">
+            <li><i class="fas fa-check"></i><span data-en="Japan: JLPT N5 certificate (minimum)" data-ja="日本: JLPT N5証明書（最低）">Japan: JLPT N5 certificate (minimum)</span></li>
+            <li><i class="fas fa-check"></i><span data-en="UK: IELTS 6.0+ or equivalent" data-ja="英国: IELTS 6.0以上または同等">UK: IELTS 6.0+ or equivalent</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Language test score reports" data-ja="語学テストスコアレポート">Language test score reports</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Medium of instruction certificates" data-ja="教育言語証明書">Medium of instruction certificates</span></li>
+          </ul>
+        </div>
+
+        <div class="requirement-category animate-on-scroll" style="transition-delay: 240ms;">
+          <div class="category-icon">
+            <i class="fas fa-file-alt"></i>
+          </div>
+          <h4 data-en="Application Documents" data-ja="申請書類">Application Documents</h4>
+          <ul class="requirement-list">
+            <li><i class="fas fa-check"></i><span data-en="Completed application forms" data-ja="完成した申請書">Completed application forms</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Statement of Purpose (SOP)" data-ja="志望動機書（SOP）">Statement of Purpose (SOP)</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Letters of recommendation (2-3)" data-ja="推薦状（2-3通）">Letters of recommendation (2-3)</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Curriculum Vitae/Resume" data-ja="履歴書/レジュメ">Curriculum Vitae/Resume</span></li>
+          </ul>
+        </div>
+
+        <div class="requirement-category animate-on-scroll" style="transition-delay: 360ms;">
+          <div class="category-icon">
+            <i class="fas fa-money-check-alt"></i>
+          </div>
+          <h4 data-en="Financial Documents" data-ja="財務書類">Financial Documents</h4>
+          <ul class="requirement-list">
+            <li><i class="fas fa-check"></i><span data-en="Bank statements (6 months minimum)" data-ja="銀行取引明細書（最低6ヶ月）">Bank statements (6 months minimum)</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Sponsorship letter/affidavit" data-ja="資金援助書/宣誓供述書">Sponsorship letter/affidavit</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Income/salary certificates" data-ja="収入/給与証明書">Income/salary certificates</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Tax returns/property documents" data-ja="納税申告書/財産書類">Tax returns/property documents</span></li>
+          </ul>
+        </div>
+
+        <div class="requirement-category animate-on-scroll" style="transition-delay: 480ms;">
+          <div class="category-icon">
+            <i class="fas fa-id-card"></i>
+          </div>
+          <h4 data-en="Personal Documents" data-ja="個人書類">Personal Documents</h4>
+          <ul class="requirement-list">
+            <li><i class="fas fa-check"></i><span data-en="Valid passport (18+ months validity)" data-ja="有効なパスポート（18ヶ月以上の有効期間）">Valid passport (18+ months validity)</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Passport-sized photographs" data-ja="パスポートサイズ写真">Passport-sized photographs</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Birth certificate" data-ja="出生証明書">Birth certificate</span></li>
+            <li><i class="fas fa-check"></i><span data-en="National ID card copy" data-ja="国民IDカードコピー">National ID card copy</span></li>
+          </ul>
+        </div>
+
+        <div class="requirement-category animate-on-scroll" style="transition-delay: 600ms;">
+          <div class="category-icon">
+            <i class="fas fa-file-medical"></i>
+          </div>
+          <h4 data-en="Medical & Other Documents" data-ja="医療・その他書類">Medical & Other Documents</h4>
+          <ul class="requirement-list">
+            <li><i class="fas fa-check"></i><span data-en="Medical examination certificate" data-ja="健康診断証明書">Medical examination certificate</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Vaccination certificates (if required)" data-ja="予防接種証明書（必要な場合）">Vaccination certificates (if required)</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Police clearance certificate" data-ja="警察証明書">Police clearance certificate</span></li>
+            <li><i class="fas fa-check"></i><span data-en="Marriage certificate (if applicable)" data-ja="結婚証明書（該当する場合）">Marriage certificate (if applicable)</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-lg-10 mx-auto">
+          <div class="requirement-important">
+            <h5 data-en="Document Preparation Note" data-ja="書類準備の注意">Document Preparation Note</h5>
+            <p data-en="All documents must be in English or officially translated. Original documents should be kept safe, and multiple notarized copies should be prepared. Document requirements may vary based on institution and embassy policies."
+               data-ja="すべての書類は英語であるか、正式に翻訳されている必要があります。原本は安全に保管し、複数の公証済みコピーを準備する必要があります。書類要件は教育機関と大使館のポリシーによって異なる場合があります。">
+              All documents must be in English or officially translated. Original documents should be kept safe, and multiple notarized copies should be prepared. Document requirements may vary based on institution and embassy policies.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process CTA Section -->
+  <section class="process-cta" id="start-process">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 mx-auto text-center">
+          <h2 class="animate-on-scroll" data-en="Ready to Start Your Journey?" data-ja="旅を始める準備はできていますか？">Ready to Start Your Journey?</h2>
+          <p class="animate-on-scroll" style="transition-delay: 120ms;"
+             data-en="Begin your study abroad process with Eminent Overseas & Consultants. Get transparent guidance, proper preparation, and ethical support for your Japan or UK study plans."
+             data-ja="エミネント海外留学コンサルタントで留学プロセスを始めましょう。日本または英国の留学計画に対して、透明なガイダンス、適切な準備、倫理的なサポートを入手できます。">
+            Begin your study abroad process with Eminent Overseas & Consultants. Get transparent guidance, proper preparation, and ethical support for your Japan or UK study plans.
+          </p>
+
+          <div class="cta-steps animate-on-scroll" style="transition-delay: 240ms;">
+            <div class="cta-step">
+              <div class="cta-step-number">1</div>
+              <p data-en="Book Consultation" data-ja="相談予約">Book Consultation</p>
+            </div>
+            <div class="cta-step">
+              <div class="cta-step-number">2</div>
+              <p data-en="Profile Assessment" data-ja="プロファイル評価">Profile Assessment</p>
+            </div>
+            <div class="cta-step">
+              <div class="cta-step-number">3</div>
+              <p data-en="Start Preparation" data-ja="準備開始">Start Preparation</p>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3 justify-content-center animate-on-scroll" style="transition-delay: 360ms;">
+            <a href="contact.php" class="btn btn-light px-5 py-3">
+              <i class="fas fa-calendar-check me-2"></i> <span data-en="Book Free Consultation" data-ja="無料相談を予約">Book Free Consultation</span>
+            </a>
+            <a href="tel:+8801736731457" class="btn btn-outline-light px-5 py-3">
+              <i class="fas fa-phone me-2"></i> <span data-en="Call/WhatsApp: +880 1736-731457" data-ja="電話/WhatsApp: +880 1736-731457">Call/WhatsApp: +880 1736-731457</span>
+            </a>
+          </div>
+
+          <p class="mt-4 animate-on-scroll" style="transition-delay: 480ms;">
+            <i class="fas fa-map-marker-alt me-2"></i>
+            <span data-en="Location: 16/9 Indira Road, Dhaka-1212, Bangladesh | Office Time: Sat-Thu, 10:00 AM – 6:00 PM"
+                  data-ja="所在地: 16/9 インディラ通り、ダッカ-1212、バングラデシュ | 営業時間: 土〜木、午前10時 – 午後6時">
+              Location: 16/9 Indira Road, Dhaka-1212, Bangladesh | Office Time: Sat-Thu, 10:00 AM – 6:00 PM
+            </span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-5 mb-lg-0 animate-on-scroll">
+          <div class="footer-logo">
+            <img src="logo.png" alt="Eminent Overseas & Consultants Logo" class="brand-logo-img" loading="lazy" />
+          </div>
+          <p class="footer-description" 
+             data-en="Eminent Overseas & Consultants provides ethical, transparent study abroad guidance for Bangladesh students pursuing education in Japan and United Kingdom. We focus on proper preparation and honest counseling."
+             data-ja="エミネント海外留学コンサルタントは、日本と英国で教育を追求するバングラデシュ人学生に倫理的で透明性のある留学ガイダンスを提供します。適切な準備と誠実なカウンセリングに焦点を当てています。">
+            Eminent Overseas & Consultants provides ethical, transparent study abroad guidance 
+            for Bangladesh students pursuing education in Japan and United Kingdom. 
+            We focus on proper preparation and honest counseling.
+          </p>
+
+          <div class="social-links">
+            <a href="https://www.facebook.com/eminentoverseasconsultantsltd/" target="_blank" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.youtube.com/@ExcelEducationCenter" target="_blank" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/8801736731457" target="_blank" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4 mb-5 mb-md-0 animate-on-scroll" style="transition-delay: 120ms;">
+          <h5 class="footer-heading" data-en="Quick Links" data-ja="クイックリンク">Quick Links</h5>
+          <a href="index.html" class="footer-link" data-en="Home" data-ja="ホーム">Home</a>
+          <a href="about.html" class="footer-link" data-en="About Us" data-ja="会社概要">About Us</a>
+          <a href="study-japan.html" class="footer-link" data-en="Study in Japan" data-ja="日本留学">Study in Japan</a>
+          <a href="study-uk.html" class="footer-link" data-en="Study in UK" data-ja="英国留学">Study in UK</a>
+          <a href="japanese-course.html" class="footer-link" data-en="Japanese Course" data-ja="日本語コース">Japanese Course</a>
+          <a href="visa-guidance.html" class="footer-link" data-en="Visa Guidance" data-ja="ビザサポート">Visa Guidance</a>
+          <a href="process.html" class="footer-link" data-en="Process" data-ja="プロセス">Process</a>
+          <a href="success-stories.html" class="footer-link" data-en="Success Stories" data-ja="成功事例">Success Stories</a>
+          <a href="#faq" class="footer-link" data-en="FAQ" data-ja="よくある質問">FAQ</a>
+          <a href="contact.php" class="footer-link" data-en="Contact" data-ja="お問い合わせ">Contact</a>
+        </div>
+
+        <div class="col-lg-3 col-md-4 mb-5 mb-md-0 animate-on-scroll" style="transition-delay: 240ms;">
+          <h5 class="footer-heading" data-en="Our Services" data-ja="サービス一覧">Our Services</h5>
+          <a href="study-japan.html" class="footer-link" data-en="Japan Study Guidance" data-ja="日本留学ガイダンス">Japan Study Guidance</a>
+          <a href="study-uk.html" class="footer-link" data-en="UK Study Guidance" data-ja="英国留学ガイダンス">UK Study Guidance</a>
+          <a href="japanese-course.html#n5" class="footer-link" data-en="Japanese N5 Course" data-ja="日本語N5コース">Japanese N5 Course</a>
+          <a href="japanese-course.html#n4" class="footer-link" data-en="Japanese N4 Course" data-ja="日本語N4コース">Japanese N4 Course</a>
+          <a href="visa-guidance.html" class="footer-link" data-en="Student Visa Support" data-ja="学生ビザサポート">Student Visa Support</a>
+          <a href="process.html" class="footer-link" data-en="Application Process" data-ja="申請プロセス">Application Process</a>
+          <a href="contact.php" class="footer-link" data-en="Free Counseling" data-ja="無料相談">Free Counseling</a>
+        </div>
+
+        <div class="col-lg-3 col-md-4 animate-on-scroll" style="transition-delay: 360ms;">
+          <h5 class="footer-heading" data-en="Contact Information" data-ja="連絡先情報">Contact Information</h5>
+          <div class="mb-4">
+            <div class="d-flex align-items-start mb-3">
+              <i class="fas fa-map-marker-alt mt-1 me-3" style="color: var(--primary-600);"></i>
+              <div>
+                <div class="fw-bold small" data-en="Office Address" data-ja="事務所住所">Office Address</div>
+                <div class="text-tertiary">16/9 Indira Road, Dhaka-1212, Bangladesh</div>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start mb-3">
+              <i class="fas fa-clock mt-1 me-3" style="color: var(--primary-600);"></i>
+              <div>
+                <div class="fw-bold small" data-en="Office Hours" data-ja="営業時間">Office Hours</div>
+                <div class="text-tertiary" data-en="Saturday – Thursday" data-ja="土曜日 – 木曜日">Saturday – Thursday</div>
+                <div class="text-tertiary" data-en="10:00 AM – 6:00 PM" data-ja="午前10時 – 午後6時">10:00 AM – 6:00 PM</div>
+              </div>
+            </div>
+
+            <div class="d-flex align-items-start">
+              <i class="fas fa-phone mt-1 me-3" style="color: var(--primary-600);"></i>
+              <div>
+                <div class="fw-bold small" data-en="Phone/WhatsApp" data-ja="電話/WhatsApp">Phone/WhatsApp</div>
+                <a href="tel:+8801736731457" class="footer-link">+880 1736-731457</a>
+                <div class="text-tertiary small mt-1" data-en="Call or message for appointment" data-ja="予約のためにお電話またはメッセージを">Call or message for appointment</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom animate-on-scroll" style="transition-delay: 480ms;">
+        <p data-en="© <span id='currentYear'></span> Eminent Overseas & Consultants. All rights reserved."
+           data-ja="© <span id='currentYear'></span> エミネント海外留学コンサルタント。無断複写・転載を禁じます。">
+          © <span id="currentYear"></span> Eminent Overseas & Consultants. All rights reserved.
+        </p>
+        <div class="footer-legal">
+          <a href="terms.html" data-en="Terms & Conditions" data-ja="利用規約">Terms & Conditions</a>
+          <a href="privacy.html" data-en="Privacy Policy" data-ja="プライバシーポリシー">Privacy Policy</a>
+          <a href="disclaimer.html" data-en="Disclaimer" data-ja="免責事項">Disclaimer</a>
+          <a href="sitemap.html" data-en="Sitemap" data-ja="サイトマップ">Sitemap</a>
+        </div>
+        <div class="crafted-by">
+          <a href="https://prodo.top" target="_blank" rel="noopener" class="footer-link" 
+             data-en="Crafted by ProDo" data-ja="ProDoによって作成">
+            Crafted by ProDo
+          </a>
+        </div>
+        <p class="small text-tertiary mt-2" data-en="We provide guidance and preparation support. We do not guarantee visa approval or admission outcomes."
+           data-ja="ガイダンスと準備サポートを提供します。ビザ承認や入学結果を保証するものではありません。">
+          We provide guidance and preparation support. We do not guarantee visa approval or admission outcomes.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize the app with custom marquee content
+    document.addEventListener('DOMContentLoaded', function() {
+      // Override marquee content for Process page
+      if (typeof LanguageManager !== 'undefined') {
+        const originalInit = LanguageManager.prototype.init;
+        LanguageManager.prototype.init = function() {
+          this.marqueeContent = {
+            en: [
+              "Eminent Overseas & Consultants | Transparent Study Abroad Process | Japan & UK Guidance",
+              "Step-by-Step Process: Consultation → Language Training → Application → Visa → Departure",
+              "No False Promises | Ethical Guidance | Proper Preparation | Guardian-Friendly Approach",
+              "16/9 Indira Road, Dhaka-1212 | Sat–Thu, 10:00 AM–6:00 PM | Start Your Process Today"
+            ],
+            ja: [
+              "エミネント海外留学コンサルタント | 透明な留学プロセス | 日本・英国ガイダンス",
+              "ステップバイステッププロセス: 相談 → 語学研修 → 申請 → ビザ → 出発",
+              "偽りの約束なし | 倫理的ガイダンス | 適切な準備 | 保護者向けサポート",
+              "16/9 インディラ通り、ダッカ-1212 | 土〜木、午前10時〜午後6時 | 今日からプロセスを開始"
+            ]
+          };
+          originalInit.call(this);
+        };
+      }
+      
+      // Initialize the app
+      if (typeof App !== 'undefined') {
+        window.app = new App();
+      }
+
+      // Initialize timeline scroll animations
+      const timelineObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+      document.querySelectorAll('.timeline-step').forEach(step => {
+        timelineObserver.observe(step);
+      });
+    });
+  </script>
+<script src="js/particles.js"></script>
+</body>
+</html>
