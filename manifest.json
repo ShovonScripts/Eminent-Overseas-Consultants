@@ -1,0 +1,17 @@
+{
+  "name": "Eminent Overseas & Consultants",
+  "short_name": "Eminent Overseas",
+  "description": "Professional overseas education consultancy for Japan and UK study programs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
