@@ -3,33 +3,166 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <title data-en="Contact Us | Eminent Overseas & Consultants" data-ja="お問い合わせ | エミネント海外留学コンサルタント">Contact Us | Eminent Overseas & Consultants</title>
   
   <!-- SEO Meta Tags -->
-  <meta name="description" data-en="Contact Eminent Overseas & Consultants for ethical study abroad guidance. Visit our Dhaka office or send us your enquiry for Japan & UK study programs."
-         data-ja="倫理的留学ガイダンスのエミネント海外留学コンサルタントにお問い合わせください。ダッカオフィスへの訪問、日本・英国留学プログラムに関するお問い合わせはこちら。">
-  <meta name="keywords" data-en="contact study abroad, Japan study enquiry, UK study enquiry, Bangladeshi student consultation, Dhaka education consultancy"
-         data-ja="留学お問い合わせ, 日本留学相談, 英国留学相談, バングラデシュ人学生相談, ダッカ教育コンサルタント">
-  <meta name="theme-color" content="#0ea5e9">
-  
+  <meta name="description" data-en="Contact Eminent Overseas & Consultants at 16/9 Indira Road, Dhaka-1212 for ethical study abroad guidance. Visit our Dhaka office (Sat-Thu 10AM-6PM) or send enquiry for Japan & UK study programs. Call +880 1736-731457."
+          data-ja="16/9 インディラ通り、ダッカ-1212のエミネント海外留学コンサルタントに倫理的留学ガイダンスでお問い合わせください。ダッカオフィス（土-木 午前10時-午後6時）への訪問、日本・英国留学プログラムの相談はこちら。電話 +880 1736-731457。">
+  <meta name="keywords" data-en="contact study abroad, Japan study enquiry, UK study enquiry, Bangladeshi student consultation, Dhaka education consultancy, 16/9 Indira Road, Dhaka 1212"
+          data-ja="留学お問い合わせ, 日本留学相談, 英国留学相談, バングラデシュ人学生相談, ダッカ教育コンサルタント, 16/9 インディラ通り, ダッカ 1212">
+  <meta name="author" content="Eminent Overseas & Consultants" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://eminentoverseas.uk/contact.php" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta name="generator" content="Eminent Overseas & Consultants" />
+
+  <!-- hreflang for multilingual support -->
+  <link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/contact.php" />
+  <link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/contact.php?lang=ja" />
+  <link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/contact.php" />
+
+  <!-- Preconnect for external resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="dns-prefetch" href="https://www.google.com" />
+  <link rel="dns-prefetch" href="https://www.facebook.com" />
+  <link rel="dns-prefetch" href="https://www.youtube.com" />
+  <link rel="dns-prefetch" href="https://wa.me" />
+
   <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Contact Us | Eminent Overseas & Consultants">
-  <meta property="og:description" content="Get in touch with our expert counselors for personalized guidance on studying in Japan or the UK">
+  <meta property="og:title" content="Contact Us | Eminent Overseas & Consultants - 16/9 Indira Road, Dhaka-1212">
+  <meta property="og:description" content="Contact Eminent Overseas & Consultants for ethical study abroad guidance. Visit our office at 16/9 Indira Road, Dhaka-1212 (Sat-Thu 10AM-6PM) or call +880 1736-731457. Japan & UK study programs.">
   <meta property="og:image" content="https://eminentoverseas.uk/images/hero-banner-1.jpg">
+  <meta property="og:image:secure_url" content="https://eminentoverseas.uk/images/hero-banner-1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Contact Eminent Overseas & Consultants - Study Abroad Guidance">
   <meta property="og:url" content="https://eminentoverseas.uk/contact.php">
   <meta property="og:type" content="website">
-  
+  <meta property="og:site_name" content="Eminent Overseas & Consultants">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Contact Eminent Overseas & Consultants">
-  <meta name="twitter:description" content="Ethical guidance for studying in Japan & UK">
+  <meta name="twitter:title" content="Contact Eminent Overseas & Consultants | Dhaka Office">
+  <meta name="twitter:description" content="Ethical study abroad guidance. Visit 16/9 Indira Road, Dhaka-1212 (Sat-Thu 10AM-6PM) or call +880 1736-731457. Japan & UK programs.">
   <meta name="twitter:image" content="https://eminentoverseas.uk/images/hero-banner-1.jpg">
+  <meta name="twitter:site" content="@EminentOverseas">
+  <meta name="twitter:creator" content="@EminentOverseas">
+
+  <!-- Schema.org JSON-LD - Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Eminent Overseas & Consultants",
+    "alternateName": "Eminent Overseas",
+    "url": "https://eminentoverseas.uk/",
+    "logo": "https://eminentoverseas.uk/logo.png",
+    "image": "https://eminentoverseas.uk/images/hero-banner-1.jpg",
+    "description": "Professional overseas education consultancy based at 16/9 Indira Road, Dhaka-1212, Bangladesh, dedicated to guiding students toward internationally recognized academic opportunities in Japan and the United Kingdom.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16/9 Indira Road",
+      "addressLocality": "Dhaka",
+      "postalCode": "1212",
+      "addressCountry": "BD"
+    },
+    "telephone": "+8801736731457",
+    "email": "info@eminentoverseas.uk",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+      "opens": "10:00",
+      "closes": "18:00"
+    },
+    "sameAs": [
+      "https://www.facebook.com/eminentoverseasconsultantsltd/",
+      "https://www.youtube.com/@ExcelEducationCenter",
+      "https://wa.me/8801736731457"
+    ],
+    "knowsAbout": ["Study in Japan", "Study in UK", "Japanese Language Training", "Student Visa Guidance", "Overseas Education Consultancy"],
+    "areaServed": "BD",
+    "foundingDate": "2018",
+    "numberOfEmployees": "10-20",
+    "currenciesAccepted": "BDT",
+    "paymentAccepted": "Cash, Bank Transfer, Mobile Banking"
+  }
+  </script>
+
+  <!-- Schema.org JSON-LD - ContactPage -->
+  <script type="application/ld+json>
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Us - Eminent Overseas & Consultants",
+    "url": "https://eminentoverseas.uk/contact.php",
+    "description": "Contact Eminent Overseas & Consultants for ethical study abroad guidance. Office at 16/9 Indira Road, Dhaka-1212. Phone: +880 1736-731457. Email: info@eminentoverseas.uk. Open Saturday-Thursday 10AM-6PM.",
+    "mainEntity": {
+      "@type": "EducationalOrganization",
+      "name": "Eminent Overseas & Consultants",
+      "url": "https://eminentoverseas.uk/",
+      "telephone": "+8801736731457",
+      "email": "info@eminentoverseas.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "16/9 Indira Road",
+        "addressLocality": "Dhaka",
+        "postalCode": "1212",
+        "addressCountry": "BD"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "inLanguage": ["en", "ja"]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="manifest" href="manifest.json" />
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Eminent Overseas & Consultants",
+    "description": "Professional overseas education consultancy for Japan and UK study programs",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "16/9 Indira Road",
+      "addressLocality": "Dhaka",
+      "postalCode": "1212",
+      "addressCountry": "Bangladesh"
+    },
+    "telephone": "+880 1736-731457",
+    "email": "info@eminentoverseas.uk",
+    "openingHours": "Sa-Th 10:00-18:00",
+    "url": "https://eminentoverseas.uk",
+    "sameAs": [
+      "https://facebook.com/eminentoverseas",
+      "https://linkedin.com/company/eminentoverseas"
+    ]
+  }
+  </script>
+  <link rel="canonical" href="https://eminentoverseas.uk/contact.php" />
   
   <!-- Fonts & Icons -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" media="print" onload="this.media='all'">
   
   <!-- Main CSS -->
   <link rel="stylesheet" href="css/style.css">
@@ -418,6 +551,25 @@
   <link rel="canonical" href="https://eminentoverseas.uk/contact.php" />
 </head>
 <body>
+  <!-- Breadcrumb Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [{
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://eminentoverseas.uk/"
+    }, {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact Us",
+      "item": "https://eminentoverseas.uk/contact.php"
+    }]
+  }
+  </script>
+
   <!-- Top Running Marquee -->
   <div class="top-marquee" aria-label="Eminent Overseas Announcement">
     <a href="contact.php" title="Start Your Study Abroad Journey">

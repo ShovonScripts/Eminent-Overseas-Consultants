@@ -1,4 +1,36 @@
+# Robots.txt for Eminent Overseas & Consultants
+# Allow all search engines to crawl the site
 User-agent: *
 Allow: /
 
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /config.php
+Disallow: /send_email.php
+Disallow: /error.log
+Disallow: /seo_update.ps1
+Disallow: /PHPMailer/
+Disallow: /public-apis-master/
+Disallow: /images/Eminent Recommends/
+Disallow: /images/team/
+Disallow: /images/classroom/
+Disallow: /images/Students/
+Disallow: /images/Partners/
+Disallow: /images/story/
+Disallow: /js/
+Disallow: /css/
+Disallow: /*.php$
+Disallow: /*.xml$
+Disallow: /*.txt$
+Disallow: /*.log$
+Disallow: /*.ps1$
+Disallow: /*.json$
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10
+
+# Sitemap location
 Sitemap: https://eminentoverseas.uk/sitemap.xml
+
+# Host preference
+Host: https://eminentoverseas.uk

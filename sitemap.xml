@@ -1,63 +1,112 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://eminentoverseas.uk/</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/about.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/about.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/about.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/about.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/study-japan.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/study-japan.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/study-japan.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/study-japan.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/study-uk.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/study-uk.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/study-uk.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/study-uk.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/japanese-course.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/japanese-course.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/japanese-course.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/japanese-course.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/visa-guidance.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/visa-guidance.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/visa-guidance.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/visa-guidance.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/process.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/process.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/process.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/process.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/success-stories.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/success-stories.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/success-stories.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/success-stories.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/contact.php</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/contact.php" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/contact.php?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/contact.php" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/terms.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/terms.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/terms.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/terms.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/privacy.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/privacy.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/privacy.html" />
   </url>
   <url>
     <loc>https://eminentoverseas.uk/disclaimer.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eminentoverseas.uk/disclaimer.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://eminentoverseas.uk/disclaimer.html?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eminentoverseas.uk/disclaimer.html" />
   </url>
 </urlset>
